@@ -3,7 +3,7 @@
 
 <div align="center">
 
-# Shahd Elheweihi
+# Shahd Elhewehi
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=55&lines=AI+%26+Machine+Learning+Enthusiast;Backend+Developer+in+Progress;Building+Intelligent+Applications;Exploring+Data+%26+Artificial+Intelligence;Turning+Ideas+into+Smart+Solutions;Learning%2C+Building+%26+Growing" alt="Typing Animation"/>
 
